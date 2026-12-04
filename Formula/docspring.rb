@@ -1,25 +1,25 @@
 class Docspring < Formula
   desc "DocSpring's command-line interface: fill PDF and Word templates, generate PDFs and manage templates from your terminal, scripts and CI"
   homepage "https://docspring.com/docs/cli/"
-  version "1.1.0"
+  version "1.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.1.0/docspring-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "d6a0d43964d723090190076c5bfab670e9cd51b47fe9fd74b43d67892d3a8783"
+      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.2.0/docspring-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "6f72673e2babe4417f6937170e8b5ab66ab584cfe81bef61676665a089e1e637"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.1.0/docspring-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "925ef6b7546147b117279a724504c22a2cedee5f44f72fe11212796ec3dc7e69"
+      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.2.0/docspring-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "c11d872352f8511083b42c5197fa621aee417e88e43f86815e31205823f2d234"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.1.0/docspring-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ab1fb9d1aafd9c1cc1ccb0b2c5e1757d681ddef94270a250f5adeeed18c69133"
+      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.2.0/docspring-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7f0bd839f641142cd3e13f9f21c0a8eab4027a52b95f296ab53a1bd6d47eb8a8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.1.0/docspring-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "366ab43ea1dc65beebb926bb689205349767eef85f96ef79741687ad3ffe8dc7"
+      url "https://github.com/DocSpring/docspring-cli/releases/download/v1.2.0/docspring-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "c6161657f006f882768b3121c4d515c51e4e0cb0715b5c417d1b7ac275d9ba2d"
     end
   end
   license "MIT"
